@@ -2,6 +2,10 @@
 
 An AI-powered conversational data analysis app. Upload a CSV file, describe what you want to know in plain English, and get AI-generated insights about your data.
 
+## 🔗 Live Demo
+
+👉 **[Try DataQueryAI here](https://dataquery-ai21.streamlit.app/)**
+
 ## ✨ Features
 
 - Upload any CSV file
