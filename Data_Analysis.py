@@ -4,6 +4,7 @@ from dotenv import load_dotenv
 import os
 import pandas as pd
 from prompts import ANALYSIS_PROMPT
+import streamlit as st
 
 load_dotenv()
 path = os.getenv("CSV_FILE_PATH")
@@ -14,7 +15,7 @@ class Analysis:
     def __init__(self, csv_file, task_description):
 
         self.api_key = os.getenv('GROQ_API_KEY')
-        self.client = Groq(api_key=self.api_key)
+        self.client = Groq(api_key=st.secrets["GROQ_API_KEY"])
 
         self.csv_file= csv_file
         self.task = task_description
